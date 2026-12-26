@@ -1,0 +1,155 @@
+1
+00:00:00,000 --> 00:00:03,375
+A shelter that needs money today usually asks strangers.
+
+2
+00:00:03,375 --> 00:00:07,474
+There is a better place to start: the people who have given before.
+
+3
+00:00:07,474 --> 00:00:10,005
+Kind Again helps a shelter write to them.
+
+4
+00:00:10,555 --> 00:00:14,730
+This is an invented shelter with two hundred and forty past donors.
+
+5
+00:00:14,730 --> 00:00:18,842
+A shelter opens its own list the same way, with one row per gift.
+
+6
+00:00:18,842 --> 00:00:20,774
+The list stays on this device.
+
+7
+00:00:21,324 --> 00:00:24,431
+Writing to people takes time, so you choose how many.
+
+8
+00:00:24,431 --> 00:00:27,948
+Each bar is one person, and yellow means you write to them.
+
+9
+00:00:27,948 --> 00:00:34,103
+The order comes from how often someone gave, how long ago, how long they have been giving, and how much.
+
+10
+00:00:34,653 --> 00:00:39,074
+We learned that order from fifty thousand past donors who really got a letter.
+
+11
+00:00:39,074 --> 00:00:45,138
+On people the model had not seen, the first half of our order brought in eighty five percent of the money.
+
+12
+00:00:45,138 --> 00:00:50,353
+The best simple score reached eighty two, and starting with the largest gifts seventy four.
+
+13
+00:00:50,353 --> 00:00:55,794
+For very short lists, largest gift first raises slightly more money, but from far fewer people.
+
+14
+00:00:56,344 --> 00:01:00,445
+Then we moved the same numbers, unchanged, to blood donors in Taiwan.
+
+15
+00:01:00,445 --> 00:01:04,131
+They ordered those people as well as a model trained on them.
+
+16
+00:01:04,681 --> 00:01:07,999
+One box keeps back one person in ten, picked at random.
+
+17
+00:01:07,999 --> 00:01:12,041
+That is how a shelter can learn what its messages really bring in.
+
+18
+00:01:12,591 --> 00:01:13,989
+Next, the opening line.
+
+19
+00:01:13,989 --> 00:01:15,996
+Help us save Bruno sounds right.
+
+20
+00:01:15,996 --> 00:01:21,895
+But in thousands of real headline tests, words like help, save and money went with fewer clicks.
+
+21
+00:01:21,895 --> 00:01:26,031
+The app scores each line and shows which words made the difference.
+
+22
+00:01:26,581 --> 00:01:28,719
+It works on lines it has never seen.
+
+23
+00:01:28,719 --> 00:01:31,807
+Type a new one, and the order changes as you write.
+
+24
+00:01:32,357 --> 00:01:39,355
+In two thousand two hundred real tests kept aside, the line it picked got eleven percent more clicks than the average line.
+
+25
+00:01:39,905 --> 00:01:42,743
+If a sponsor doubles gifts, the message says so.
+
+26
+00:01:42,743 --> 00:01:49,603
+In the same mailing, chance decided who was offered a match, and those people gave twenty three percent more often.
+
+27
+00:01:49,603 --> 00:01:53,387
+Tripling showed no clear extra effect, so the app only doubles.
+
+28
+00:01:53,937 --> 00:01:54,487
+Now send.
+
+29
+00:01:54,487 --> 00:01:58,031
+Each message is ready, with the person's name and a link.
+
+30
+00:01:58,031 --> 00:02:02,919
+It opens in the shelter's own WhatsApp, and the next person is already waiting.
+
+31
+00:02:03,469 --> 00:02:05,162
+The link opens a gift page.
+
+32
+00:02:05,162 --> 00:02:08,487
+The middle amount is that person's own largest gift.
+
+33
+00:02:08,487 --> 00:02:10,180
+Payment is simulated here.
+
+34
+00:02:10,180 --> 00:02:16,077
+In real use, the shelter's own payment page opens, so the money goes straight to the shelter.
+
+35
+00:02:16,627 --> 00:02:18,603
+When gifts come in, write them down.
+
+36
+00:02:18,603 --> 00:02:24,093
+The app compares them with the people kept back, and says so when there are too few people to tell.
+
+37
+00:02:24,643 --> 00:02:29,872
+Everything runs in the browser, so there is no server to pay for and no fee per message.
+
+38
+00:02:29,872 --> 00:02:33,139
+We have not tested it with pet donors in Malaysia yet.
+
+39
+00:02:33,139 --> 00:02:35,694
+A shelter can do that with its first list.

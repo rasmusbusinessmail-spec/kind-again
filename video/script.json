@@ -1,0 +1,16 @@
+[
+["start","A shelter that needs money today usually asks strangers. There is a better place to start: the people who have given before. Kind Again helps a shelter write to them."],
+["load","This is an invented shelter with two hundred and forty past donors. A shelter opens its own list the same way, with one row per gift. The list stays on this device."],
+["order","Writing to people takes time, so you choose how many. Each bar is one person, and yellow means you write to them. The order comes from how often someone gave, how long ago, how long they have been giving, and how much."],
+["proof","We learned that order from fifty thousand past donors who really got a letter. On people the model had not seen, the first half of our order brought in eighty five percent of the money. The best simple score reached eighty two, and starting with the largest gifts seventy four. For very short lists, largest gift first raises slightly more money, but from far fewer people."],
+["travel","Then we moved the same numbers, unchanged, to blood donors in Taiwan. They ordered those people as well as a model trained on them."],
+["hold","One box keeps back one person in ten, picked at random. That is how a shelter can learn what its messages really bring in."],
+["lines","Next, the opening line. Help us save Bruno sounds right. But in thousands of real headline tests, words like help, save and money went with fewer clicks. The app scores each line and shows which words made the difference."],
+["type","It works on lines it has never seen. Type a new one, and the order changes as you write."],
+["linesproof","In two thousand two hundred real tests kept aside, the line it picked got eleven percent more clicks than the average line."],
+["match","If a sponsor doubles gifts, the message says so. In the same mailing, chance decided who was offered a match, and those people gave twenty three percent more often. Tripling showed no clear extra effect, so the app only doubles."],
+["send","Now send. Each message is ready, with the person's name and a link. It opens in the shelter's own WhatsApp, and the next person is already waiting."],
+["give","The link opens a gift page. The middle amount is that person's own largest gift. Payment is simulated here. In real use, the shelter's own payment page opens, so the money goes straight to the shelter."],
+["results","When gifts come in, write them down. The app compares them with the people kept back, and says so when there are too few people to tell."],
+["end","Everything runs in the browser, so there is no server to pay for and no fee per message. We have not tested it with pet donors in Malaysia yet. A shelter can do that with its first list."]
+]
