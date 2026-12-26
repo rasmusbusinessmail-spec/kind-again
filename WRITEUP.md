@@ -2,10 +2,10 @@
 
 **Write to the people who helped before. Know who first, what to say, and whether it worked.**
 
-- **Try it:** LIVE_URL
-- **Video (2:36):** VIDEO_URL
-- **Notebook:** NOTEBOOK_URL
-- **Code:** GITHUB_URL
+- **Try it:** https://rasmusbusinessmail-spec.github.io/kind-again/
+- **Video (2:36):** https://youtu.be/n1KzlOJBd0w
+- **Notebook:** https://www.kaggle.com/code/rasmushovgaard/kind-again-who-to-write-to-first
+- **Code:** https://github.com/rasmusbusinessmail-spec/kind-again
 
 ## The problem
 
