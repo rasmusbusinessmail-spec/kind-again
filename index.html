@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Kind Again: write to the people who helped before</title>
+<meta name="description" content="Kind Again helps an animal shelter choose which past donors to write to, what to say first, and sends the messages from your own WhatsApp.">
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#people">Skip to your list</a>
+<header class="top"><a class="logo" href="./"><img src="icon.svg" alt="" width="30" height="30">Kind Again</a>
+<nav aria-label="Steps"><a href="#people">1 People</a><a href="#words">2 Words</a><a href="#send">3 Send</a><a href="#results">4 Results</a></nav></header>
+<main>
+<section class="hero">
+  <h1>Someone on your list would help again. Write to them first.</h1>
+  <p class="lead">Give Kind Again your shelter’s list of past gifts. It puts people in order, tests your opening line, and prepares each message for your own WhatsApp.</p>
+  <p class="row"><button class="go" id="sample">Try it with an invented shelter</button><a class="quiet" href="#people">Use my own list</a></p>
+  <p class="safe">Your list stays on this device. Nothing leaves it except the messages you open in WhatsApp.</p>
+</section>
+
+<section id="people" class="step"><h2><b>1</b> Who to write to</h2>
+  <div id="load">
+    <p>Open a list from Excel, Google Sheets or your bank, saved as CSV. One row per gift is enough: <strong>Name, Phone, Date, Amount</strong>. Malay headings work too. Only include people who agreed to hear from you.</p>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".csv,.txt,.tsv,text/csv,text/plain"><strong>Choose a CSV file</strong><span>or drop it here</span></label>
+    <details><summary>Paste rows instead</summary><label for="paste">Rows copied from a spreadsheet, with the headings</label><textarea id="paste" rows="6" placeholder="Name,Phone,Date,Amount"></textarea><button id="usepaste">Use these rows</button></details>
+  </div>
+  <p class="error" id="listerror" role="alert"></p>
+  <div id="ranked" hidden>
+    <p id="listnote"></p><details id="problems" hidden><summary></summary><ul></ul></details>
+    <label class="big" for="count">I have time to write <output id="countout"></output></label>
+    <input type="range" id="count" min="1" step="1">
+    <div id="strip" role="img"></div>
+    <p id="stripnote" class="note"></p>
+    <label class="check"><input type="checkbox" id="hold"> <span><strong>Keep back 1 in 10 of them, picked at random.</strong> They get no message this time. It is the only way to learn how much your messages really bring in.</span></label>
+    <div class="scroll"><table><thead><tr><th>Order</th><th>Person</th><th>Why here</th><th class="n">Largest gift</th></tr></thead><tbody id="toplist"></tbody></table></div>
+    <button class="quiet" id="more">Show more people</button>
+  </div>
+</section>
+
+<section id="words" class="step"><h2><b>2</b> What to say</h2>
+  <form id="appeal" autocomplete="off">
+    <div class="pair"><label>Shelter name<input name="shelter" maxlength="80" required></label><label>Animal’s name<input name="animal" maxlength="60" required></label></div>
+    <div class="pair three"><label>Animal<select name="kind"><option value="dog">Dog</option><option value="cat">Cat</option></select></label><label>Amount needed (RM)<input name="goal" type="number" min="1" max="1000000" inputmode="numeric" required></label><label>Message language<select name="lang"><option value="en">English</option><option value="ms">Bahasa Melayu</option></select></label></div>
+    <label>What happened, and what the money pays for<textarea name="story" rows="3" maxlength="800" required></textarea></label>
+    <fieldset><legend>Opening lines</legend><p class="note">Write at least two, all true. This line decides whether people read on. We put them in order using more than 12,000 real tests of which line people chose to open.</p>
+      <div id="lines"></div><button type="button" class="quiet" id="addline">Add a line</button><div id="linenote" class="note" aria-live="polite"></div></fieldset>
+    <details id="matchbox"><summary>A sponsor will double the gifts</summary><div class="pair"><label>Sponsor name<input name="sponsor" maxlength="60"></label><label>Sponsor’s limit (RM)<input name="pot" type="number" min="0" max="1000000" inputmode="numeric"></label></div>
+      <p class="note">When 50,000 past donors got a letter, those offered a match gave 23% more often. Offering to triple or quadruple gifts showed no clear extra effect, so a doubled gift is the only choice here.</p></details>
+  </form>
+</section>
+
+<section id="send" class="step"><h2><b>3</b> Send, one person at a time</h2>
+  <p id="sendwait">Add your list and finish the message above. Your first message will appear here.</p>
+  <div id="sender" hidden><p id="progress" class="big"></p><progress id="bar" max="1" value="0"></progress>
+    <div class="letter"><p id="to"></p><pre id="msg"></pre></div>
+    <p class="row"><a class="go" id="wa" target="_blank" rel="noopener noreferrer">Open in WhatsApp</a><button id="copy">Copy message</button><a class="quiet" id="see" target="_blank" rel="noopener">See the gift page</a></p>
+    <p class="row"><button class="quiet" id="prev">Back</button><button class="quiet" id="skipone">Skip this person</button><button class="quiet" id="never">Never write to this person</button></p>
+    <p class="note" id="said" role="status"></p><p class="note">WhatsApp opens with the message written. You press send, so it comes from a number people know. Add a photo of the animal there.</p></div>
+</section>
+
+<section id="results" class="step"><h2><b>4</b> What came back</h2>
+  <p id="reswait">When you have sent messages, write down the gifts here.</p>
+  <div id="res" hidden><dl id="totals"></dl><p id="verdict"></p><label for="find">Find a person who gave</label><input id="find" type="search" placeholder="Name"><div class="scroll"><table><thead><tr><th>Person</th><th>Message</th><th>Gave (RM)</th></tr></thead><tbody id="gifts"></tbody></table></div>
+  <button id="save">Download as a spreadsheet</button></div>
+</section>
+
+<section class="step proof"><h2>How we know</h2>
+  <div class="facts"><div><strong>85%</strong><p>of the money came from the first half of our order, when we tested it on 50,082 past donors of a US non-profit. The best simple score reached 82%, and largest gift first 74%.</p></div>
+  <div><strong>43% more</strong><p>people gave again among the first fifth of our order than among the fifth with the largest gifts. Those few brought in slightly more money.</p></div>
+  <div><strong>11% more</strong><p>clicks for the line we would pick than for the writer’s average line, in 2,231 real tests we had kept aside.</p></div></div>
+  <p>None of these people were pet donors in Malaysia. The order also worked on blood donors in Taiwan without any change, but only your own results can show how well it works for you. That is why step 1 can keep some people back.</p>
+</section>
+</main>
+<footer><p>Payments in this demo are simulated. Everything else works.</p><button class="quiet" id="wipe">Delete everything from this device</button></footer>
+<script src="model.js"></script><script src="core.js"></script><script src="sample.js"></script><script src="app.js"></script>
+</body></html>
